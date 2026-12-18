@@ -1,2 +1,3 @@
 # Yc16-bit.github.io
-Digital Asset Links for IQC TWA app
+
+个人站点仓库，当前只保留 `.well-known/assetlinks.json`（App 链接校验）与 `.nojekyll`。
